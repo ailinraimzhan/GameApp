@@ -1,0 +1,41 @@
+body {
+    background-image: url('sea.png');
+    background-color: beige;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 100vh;
+}
+
+#container {
+    background-color: rgb(255, 255, 255, 0.83);
+    width: 350px;
+    height: 350px;
+    margin-top: 175px;
+    margin-left: 525px;
+}
+
+h3 {
+    text-align: center;
+    margin-top: 50px;
+}
+
+#guess {
+    margin-left: 76px;
+    margin-top: 50px;
+}
+
+@media all and (max-width:800px) {
+    #container {
+        margin-left: 200px;
+    }
+}
+
+@media all and (max-width:500px) {
+    #container {
+        margin-left: 40px;
+    }
+
+    body {
+        background-position: center;
+    }
+}
